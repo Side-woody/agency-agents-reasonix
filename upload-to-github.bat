@@ -22,6 +22,7 @@ echo.
 echo 正在上传，请稍候...
 echo.
 
+set PATH=D:\Git\cmd;%PATH%
 cd /d "C:\Users\30241\AppData\Roaming\reasonix\global-workspace\agency-agents-reasonix"
 
 git add -A
